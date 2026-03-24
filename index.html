@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampaignIQ — Visa Australia Q1 FY26</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Figtree:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--vb:#1A1F71;--vbm:#1e2580;--vbl:#252d99;--vy:#F7B600;--bg:#f0f2f9;--surf:#fff;--surf2:#eef0fa;--bdr:#d4d8ef;--bdrb:#b4bad8;--txt:#12185a;--txtm:#7b82b8;--txts:#4a528a;--green:#1a9e5c;--red:#d14520;--amber:#ba7517;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Figtree',sans-serif;background:var(--bg);color:var(--txt);min-height:100vh;overflow-x:hidden;}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(circle,rgba(26,31,113,0.06) 1px,transparent 1px);background-size:28px 28px;pointer-events:none;z-index:0;}
+.app{display:flex;min-height:100vh;position:relative;z-index:1;}
+.sidebar{width:242px;flex-shrink:0;background:var(--vb);display:flex;flex-direction:column;position:sticky;top:0;height:100vh;box-shadow:4px 0 20px rgba(26,31,113,.18);}
+.sb-logo{padding:20px 18px 16px;border-bottom:1px solid rgba(255,255,255,.1);display:flex;align-items:center;gap:10px;}
+.vis-stripe{display:flex;flex-direction:column;gap:3px;}
+.vis-stripe span{display:block;height:4px;border-radius:2px;}
+.vis-stripe span:nth-child(1){width:22px;background:var(--vy);}
+.vis-stripe span:nth-child(2){width:16px;background:rgba(255,255,255,.4);}
+.vis-stripe span:nth-child(3){width:10px;background:rgba(255,255,255,.18);}
+.logo-mark{font-family:'DM Serif Display',serif;font-size:21px;color:#fff;letter-spacing:-.5px;}
+.logo-mark span{color:var(--vy);}
+.logo-sub{font-family:'IBM Plex Mono',monospace;font-size:9px;color:rgba(255,255,255,.45);margin-top:2px;letter-spacing:.08em;text-transform:uppercase;}
+.sb-nav{padding:14px 10px;flex:1;overflow-y:auto;}
+.nav-lbl{font-family:'IBM Plex Mono',monospace;font-size:9px;color:rgba(255,255,255,.4);letter-spacing:.12em;text-transform:uppercase;padding:0 8px;margin:14px 0 6px;}
+.nav-item{display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;cursor:pointer;color:rgba(255,255,255,.72);font-size:13.5px;font-weight:500;transition:all .15s;margin-bottom:2px;}
+.nav-item:hover{background:rgba(255,255,255,.08);color:#fff;}
+.nav-item.active{background:var(--vy);color:var(--vb);font-weight:700;}
+.nav-item svg{width:15px;height:15px;flex-shrink:0;}
+.nav-badge{margin-left:auto;background:var(--vy);color:var(--vb);font-size:10px;font-family:'IBM Plex Mono',monospace;padding:1px 6px;border-radius:20px;font-weight:700;}
+.nav-item.active .nav-badge{background:var(--vb);color:var(--vy);}
+.sb-mkts{padding:10px;border-top:1px solid rgba(255,255,255,.1);}
+.sb-mkts-ttl{font-family:'IBM Plex Mono',monospace;font-size:9px;color:rgba(255,255,255,.4);letter-spacing:.12em;text-transform:uppercase;padding:0 8px;margin-bottom:6px;}
+.sb-mkt{display:flex;align-items:center;gap:8px;padding:6px 10px;border-radius:7px;cursor:pointer;margin-bottom:1px;transition:background .15s;}
+.sb-mkt:hover{background:rgba(255,255,255,.07);}
+.sb-mkt-flag{font-size:15px;}
+.sb-mkt-name{font-size:12px;color:rgba(255,255,255,.72);flex:1;}
+.sb-mkt-count{font-family:'IBM Plex Mono',monospace;font-size:10px;color:rgba(255,255,255,.4);background:rgba(255,255,255,.08);padding:1px 7px;border-radius:10px;}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden;}
+.topbar{display:flex;align-items:center;justify-content:space-between;padding:13px 26px;border-bottom:1px solid var(--bdr);background:var(--surf);gap:14px;}
+.topbar-title{font-family:'DM Serif Display',serif;font-size:19px;color:var(--vb);}
+.topbar-sub{font-size:11.5px;color:var(--txtm);font-family:'IBM Plex Mono',monospace;margin-top:2px;}
+.topbar-r{display:flex;align-items:center;gap:10px;}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 15px;border-radius:8px;font-size:12.5px;font-weight:600;cursor:pointer;transition:all .15s;font-family:'Figtree',sans-serif;border:none;}
+.btn-p{background:var(--vb);color:#fff;}
+.btn-p:hover{background:var(--vbl);transform:translateY(-1px);box-shadow:0 4px 14px rgba(26,31,113,.28);}
+.btn-g{background:transparent;color:var(--vb);border:1.5px solid var(--vb);}
+.btn-g:hover{background:var(--vb);color:#fff;}
+.content{flex:1;padding:20px 24px;overflow-y:auto;display:flex;flex-direction:column;gap:18px;}
+.seg-bar-select{background:var(--vb);border-radius:12px;padding:13px 18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;}
+.seg-bar-lbl2{font-family:'IBM Plex Mono',monospace;font-size:9px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.12em;margin-right:2px;}
+.seg-btn2{display:flex;align-items:center;gap:6px;padding:6px 13px;border-radius:7px;cursor:pointer;border:1.5px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:rgba(255,255,255,.7);font-size:12.5px;font-weight:500;font-family:'Figtree',sans-serif;transition:all .18s;}
+.seg-btn2:hover{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;}
+.seg-btn2.active{background:var(--vy);border-color:var(--vy);color:var(--vb);font-weight:700;}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:12px;}
+.sec-title{font-family:'DM Serif Display',serif;font-size:17px;color:var(--vb);}
+.sec-sub{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--txtm);letter-spacing:.08em;}
+.cmp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.cmp-card{background:var(--surf);border:1px solid var(--bdr);border-radius:14px;overflow:hidden;cursor:pointer;transition:all .2s;position:relative;}
+.cmp-card:hover{box-shadow:0 6px 24px rgba(26,31,113,.13);transform:translateY(-2px);border-color:var(--vb);}
+.cmp-card.selected{border-color:var(--vb);border-left:4px solid var(--vy);background:rgba(26,31,113,.015);}
+.cmp-status{position:absolute;top:12px;right:12px;width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 2px rgba(26,158,92,.2);}
+.cmp-hdr{padding:14px 16px 12px;border-bottom:1px solid var(--bdr);background:var(--surf2);display:flex;align-items:flex-start;gap:10px;}
+.cmp-logo{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:22px;flex-shrink:0;background:var(--vb);}
+.cmp-brand{font-size:14px;font-weight:700;color:var(--vb);line-height:1.2;}
+.cmp-cname{font-size:11.5px;color:var(--txts);margin-top:3px;}
+.cmp-status-badge{margin-top:5px;display:inline-flex;align-items:center;gap:4px;font-size:10px;color:var(--green);font-family:'IBM Plex Mono',monospace;}
+.cmp-status-dot{width:6px;height:6px;border-radius:50%;background:var(--green);}
+.cmp-mkt-pill{margin-left:auto;display:flex;align-items:center;gap:5px;padding:3px 9px;border-radius:20px;background:rgba(26,31,113,.08);font-size:10.5px;color:var(--vb);font-family:'IBM Plex Mono',monospace;font-weight:600;white-space:nowrap;flex-shrink:0;}
+.cmp-body{padding:14px 16px;}
+.cmp-section-lbl{font-family:'IBM Plex Mono',monospace;font-size:8.5px;text-transform:uppercase;letter-spacing:.12em;color:rgba(26,31,113,.4);margin-bottom:6px;display:flex;align-items:center;gap:6px;}
+.cmp-section-lbl::after{content:'';flex:1;height:1px;background:var(--bdr);}
+.kpi-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px;}
+.kpi-tile{background:var(--surf2);border:1px solid var(--bdr);border-radius:8px;padding:10px 10px 8px;text-align:center;}
+.kpi-tile-val{font-family:'DM Serif Display',serif;font-size:19px;color:var(--vb);line-height:1;}
+.kpi-tile-lbl{font-size:9px;font-family:'IBM Plex Mono',monospace;color:var(--txtm);text-transform:uppercase;letter-spacing:.06em;margin:4px 0 5px;}
+.kpi-tile-delta{font-size:9.5px;font-family:'IBM Plex Mono',monospace;display:flex;align-items:center;justify-content:center;gap:2px;}
+.delta-up{color:var(--green);}
+.delta-flat{color:var(--txtm);}
+.delta-down{color:var(--red);}
+.cmpd-rows{display:flex;flex-direction:column;gap:8px;margin-bottom:12px;}
+.cmpd-row{background:var(--surf2);border:1px solid var(--bdr);border-radius:8px;padding:10px 12px;}
+.cmpd-row-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px;}
+.cmpd-row-name{font-size:11.5px;font-weight:600;color:var(--vb);}
+.cmpd-row-vals{display:flex;align-items:center;gap:6px;}
+.cmpd-val{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:700;}
+.cmpd-val.seen{color:var(--vb);}
+.cmpd-val.ns{color:var(--txtm);}
+.cmpd-vs{font-size:9px;color:var(--txtm);}
+.cmpd-bar-wrap{display:flex;gap:4px;align-items:center;}
+.cmpd-bar-track{flex:1;height:5px;background:#e0e3f4;border-radius:3px;overflow:hidden;}
+.cmpd-bar-fill-s{height:100%;border-radius:3px;background:var(--vb);transition:width .8s cubic-bezier(.4,0,.2,1);}
+.cmpd-bar-fill-ns{height:100%;border-radius:3px;background:var(--bdrb);transition:width .8s cubic-bezier(.4,0,.2,1);}
+.cmpd-bar-lbl{font-family:'IBM Plex Mono',monospace;font-size:8.5px;color:var(--txtm);white-space:nowrap;}
+.uplift-badge{display:inline-flex;align-items:center;padding:2px 8px;border-radius:5px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:700;}
+.badge-up{background:rgba(26,158,92,.12);color:var(--green);}
+.badge-flat{background:rgba(136,135,128,.12);color:var(--txtm);}
+.badge-down{background:rgba(209,69,32,.1);color:var(--red);}
+.cmp-view-btn{margin-left:auto;font-size:10.5px;font-family:'IBM Plex Mono',monospace;color:var(--vb);background:var(--surf2);border:1px solid var(--bdr);padding:3px 9px;border-radius:6px;cursor:pointer;transition:all .15s;white-space:nowrap;}
+.cmp-view-btn:hover{background:var(--vb);color:#fff;border-color:var(--vb);}
+.cmp-detail{background:var(--surf);border:1px solid var(--bdr);border-radius:14px;overflow:hidden;}
+.cd-hdr{background:var(--vb);padding:18px 22px;display:flex;align-items:center;gap:14px;}
+.cd-logo{width:48px;height:48px;border-radius:12px;background:var(--vy);display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0;}
+.cd-title{font-family:'DM Serif Display',serif;font-size:18px;color:#fff;}
+.cd-meta{font-size:11px;color:rgba(255,255,255,.55);font-family:'IBM Plex Mono',monospace;margin-top:3px;}
+.cd-close{margin-left:auto;width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,.1);border:none;cursor:pointer;color:#fff;display:flex;align-items:center;justify-content:center;transition:background .15s;flex-shrink:0;}
+.cd-close:hover{background:rgba(255,255,255,.2);}
+.cd-body{padding:20px 22px;display:flex;flex-direction:column;gap:18px;}
+.cd-section-title{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.12em;color:rgba(26,31,113,.45);margin-bottom:10px;padding-bottom:6px;border-bottom:1px solid var(--bdr);}
+.cd-kpi-group{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:4px;}
+.cd-kpi-tile{background:var(--surf2);border:1px solid var(--bdr);border-radius:10px;padding:14px;text-align:center;position:relative;overflow:hidden;}
+.cd-kpi-tile::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--vb);}
+.cd-kpi-tile.gold::before{background:var(--vy);}
+.cd-kpi-tile.gold{background:var(--vb);}
+.cd-kpi-seen{font-family:'DM Serif Display',serif;font-size:24px;color:var(--vb);line-height:1;}
+.cd-kpi-tile.gold .cd-kpi-seen{color:var(--vy);}
+.cd-kpi-lbl-main{font-family:'IBM Plex Mono',monospace;font-size:9px;text-transform:uppercase;letter-spacing:.09em;color:var(--txtm);margin:4px 0 6px;}
+.cd-kpi-tile.gold .cd-kpi-lbl-main{color:rgba(255,255,255,.5);}
+.cd-kpi-diff{display:inline-flex;align-items:center;gap:3px;font-family:'IBM Plex Mono',monospace;font-size:10px;font-weight:600;padding:2px 7px;border-radius:5px;}
+.diff-up{background:rgba(26,158,92,.1);color:var(--green);}
+.diff-flat{background:rgba(136,135,128,.1);color:var(--txtm);}
+.diff-down{background:rgba(209,69,32,.08);color:var(--red);}
+.cd-kpi-tile.gold .cd-kpi-diff{background:rgba(247,182,0,.2);color:var(--vy);}
+.diag-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.diag-card{background:var(--surf2);border:1px solid var(--bdr);border-radius:10px;padding:16px;}
+.diag-bar-row{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+.diag-lbl{font-size:11px;color:var(--txts);width:160px;flex-shrink:0;}
+.diag-bars{flex:1;display:flex;flex-direction:column;gap:3px;}
+.diag-bar-wrap{display:flex;align-items:center;gap:5px;}
+.diag-bar-tag{font-family:'IBM Plex Mono',monospace;font-size:8px;width:18px;flex-shrink:0;}
+.diag-bar-track{flex:1;height:5px;background:#e0e3f4;border-radius:3px;overflow:hidden;}
+.diag-bar-fill{height:100%;border-radius:3px;transition:width .8s ease;}
+.diag-bar-val{font-family:'IBM Plex Mono',monospace;font-size:9px;width:28px;text-align:right;}
+.seg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+.seg-card{background:var(--surf2);border:1px solid var(--bdr);border-radius:10px;padding:12px;text-align:center;}
+.seg-card-name{font-size:11px;color:var(--txts);margin-bottom:6px;}
+.seg-recall{font-family:'DM Serif Display',serif;font-size:20px;color:var(--vb);}
+.seg-recall-lbl{font-family:'IBM Plex Mono',monospace;font-size:8px;color:var(--txtm);margin-top:2px;}
+.seg-recall-norm{font-size:10px;color:var(--txtm);margin-top:3px;}
+.insight-box{background:rgba(26,31,113,.04);border:1px solid rgba(26,31,113,.1);border-left:3px solid var(--vy);border-radius:8px;padding:12px 14px;}
+.insight-text{font-size:12.5px;color:var(--txts);line-height:1.6;}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.panel{background:var(--surf);border:1px solid var(--bdr);border-radius:12px;overflow:hidden;}
+.panel-hdr{padding:12px 16px;border-bottom:1px solid var(--bdr);background:var(--surf2);display:flex;align-items:center;justify-content:space-between;}
+.panel-ttl{font-size:13px;font-weight:600;color:var(--vb);display:flex;align-items:center;gap:7px;}
+.panel-body{padding:16px;}
+.ai-chat{background:var(--surf);border:1px solid var(--bdr);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;}
+.chat-msgs{padding:16px;min-height:140px;max-height:260px;overflow-y:auto;display:flex;flex-direction:column;gap:12px;background:var(--surf2);}
+.chat-msg{display:flex;gap:8px;animation:fadeUp .22s ease;}
+@keyframes fadeUp{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.chat-av{width:26px;height:26px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;margin-top:2px;}
+.av-ai{background:var(--vb);color:var(--vy);font-family:'IBM Plex Mono',monospace;}
+.av-u{background:var(--vy);color:var(--vb);}
+.chat-bubble{background:#fff;border:1px solid var(--bdr);border-radius:9px;padding:9px 13px;font-size:12.5px;line-height:1.55;color:var(--txts);max-width:92%;}
+.chat-bubble.ai{border-color:rgba(26,31,113,.15);}
+.chat-bubble strong{color:var(--vb);}
+.chat-in-row{display:flex;gap:8px;padding:12px 16px;border-top:1px solid var(--bdr);background:#fff;}
+.chat-in{flex:1;background:var(--surf2);border:1.5px solid var(--bdr);border-radius:7px;padding:9px 13px;font-size:12.5px;font-family:'Figtree',sans-serif;color:var(--txt);outline:none;transition:border-color .15s;}
+.chat-in::placeholder{color:var(--txtm);}
+.chat-in:focus{border-color:var(--vb);}
+.chat-send-btn{width:36px;height:36px;border-radius:7px;background:var(--vb);border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--vy);transition:all .15s;flex-shrink:0;}
+.chat-send-btn:hover{background:var(--vbl);transform:scale(1.04);}
+.chat-send-btn:disabled{opacity:.5;cursor:not-allowed;transform:none;}
+.chat-send-btn svg{width:14px;height:14px;}
+.saliency-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.sal-card{background:var(--surf);border:1px solid var(--bdr);border-radius:12px;padding:16px;}
+.sal-title{font-size:13px;font-weight:600;color:var(--vb);margin-bottom:14px;}
+.sal-row{display:flex;align-items:center;gap:8px;margin-bottom:8px;}
+.sal-brand{font-size:11.5px;color:var(--txts);width:80px;flex-shrink:0;}
+.sal-track{flex:1;height:7px;background:var(--surf2);border-radius:4px;overflow:hidden;border:1px solid var(--bdr);}
+.sal-fill{height:100%;border-radius:4px;transition:width .8s ease;}
+.sal-val{font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:600;width:32px;text-align:right;}
+.mama-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:14px;}
+.mama-seg{background:var(--surf2);border:1px solid var(--bdr);border-radius:10px;padding:12px;text-align:center;}
+.mama-seg-name{font-size:10px;color:var(--txtm);font-family:'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px;}
+.mama-aware{font-family:'DM Serif Display',serif;font-size:22px;color:var(--vb);}
+.mama-sub{font-size:10px;color:var(--txtm);margin-top:2px;}
+.mama-watched{font-size:11px;font-weight:600;color:var(--txts);margin-top:4px;}
+.report-list{display:flex;flex-direction:column;gap:8px;}
+.report-item{display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--surf);border:1px solid var(--bdr);border-radius:10px;cursor:pointer;transition:all .15s;}
+.report-item:hover{border-color:var(--vb);box-shadow:0 2px 10px rgba(26,31,113,.08);}
+.report-item.active-r{border-color:var(--vb);border-left:4px solid var(--vy);}
+.r-icon{width:36px;height:36px;border-radius:8px;background:var(--vb);display:flex;align-items:center;justify-content:center;color:var(--vy);flex-shrink:0;}
+.r-name{font-size:13px;font-weight:600;color:var(--vb);}
+.r-meta{font-size:11px;color:var(--txtm);font-family:'IBM Plex Mono',monospace;margin-top:2px;}
+.status-ok{background:rgba(26,158,92,.1);color:var(--green);border:1px solid rgba(26,158,92,.22);padding:2px 9px;border-radius:20px;font-size:10px;font-family:'IBM Plex Mono',monospace;}
+.dt-toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:16px;}
+.dt-filter-group{display:flex;align-items:center;gap:6px;}
+.dt-filter-lbl{font-family:'IBM Plex Mono',monospace;font-size:9.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--txtm);white-space:nowrap;}
+.dt-select{appearance:none;background:var(--surf);border:1.5px solid var(--bdr);border-radius:8px;padding:7px 30px 7px 12px;font-size:12.5px;font-family:'Figtree',sans-serif;color:var(--txt);cursor:pointer;outline:none;transition:border-color .15s;background-image:url("data:image/svg+xml,%3Csvg width='10' height='6' viewBox='0 0 10 6' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%237b82b8' stroke-width='1.5' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;}
+.dt-select:focus{border-color:var(--vb);}
+.dt-divider{width:1px;height:22px;background:var(--bdr);margin:0 4px;}
+.dt-export-btn{display:flex;align-items:center;gap:6px;padding:7px 14px;border-radius:8px;font-size:12px;font-weight:600;cursor:pointer;border:1.5px solid var(--vb);background:transparent;color:var(--vb);font-family:'Figtree',sans-serif;transition:all .15s;white-space:nowrap;margin-left:auto;}
+.dt-export-btn:hover{background:var(--vb);color:#fff;}
+.dt-wrap{background:var(--surf);border:1px solid var(--bdr);border-radius:14px;overflow:hidden;}
+.dt-info-bar{display:flex;align-items:center;justify-content:space-between;padding:11px 18px;background:var(--surf2);border-bottom:1px solid var(--bdr);}
+.dt-info-text{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--txtm);letter-spacing:.06em;}
+.dt-info-text strong{color:var(--vb);}
+.dt-scroll{overflow-x:auto;}
+.dt-table{width:100%;border-collapse:collapse;font-size:12.5px;}
+.dt-table thead tr{background:var(--vb);}
+.dt-table thead th{padding:11px 14px;text-align:left;font-family:'IBM Plex Mono',monospace;font-size:9px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.7);white-space:nowrap;cursor:pointer;user-select:none;transition:color .15s;}
+.dt-table thead th:hover{color:#fff;}
+.dt-table thead th.sorted{color:var(--vy);}
+.dt-table tbody tr{border-bottom:1px solid var(--bdr);transition:background .12s;}
+.dt-table tbody tr:last-child{border-bottom:none;}
+.dt-table tbody tr:hover{background:rgba(26,31,113,.03);}
+.dt-table tbody tr.row-highlight{background:rgba(247,182,0,.06);border-left:3px solid var(--vy);}
+.dt-table td{padding:11px 14px;vertical-align:middle;white-space:nowrap;}
+.dt-val{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;color:var(--vb);}
+.dt-val-muted{font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--txtm);}
+.dt-uplift-badge{display:inline-flex;align-items:center;background:var(--vy);color:var(--vb);font-family:'IBM Plex Mono',monospace;font-size:11px;font-weight:700;padding:2px 9px;border-radius:6px;}
+.dt-pagination{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-top:1px solid var(--bdr);background:var(--surf2);}
+.dt-page-info{font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--txtm);}
+.dt-page-btns{display:flex;gap:4px;}
+.dt-page-btn{width:28px;height:28px;border-radius:6px;border:1px solid var(--bdr);background:var(--surf);font-size:12px;cursor:pointer;display:flex;align-items:center;justify-content:center;color:var(--vb);transition:all .13s;font-family:'IBM Plex Mono',monospace;}
+.dt-page-btn:hover{background:var(--surf2);}
+.dt-page-btn.active{background:var(--vb);color:#fff;border-color:var(--vb);}
+.dt-page-btn:disabled{opacity:.35;cursor:not-allowed;}
+.section-heading{font-family:'DM Serif Display',serif;font-size:19px;color:var(--vb);margin-bottom:3px;}
+.section-sub{font-size:10.5px;color:var(--txtm);font-family:'IBM Plex Mono',monospace;margin-bottom:14px;letter-spacing:.07em;}
+.pulse-dot{width:7px;height:7px;border-radius:50%;background:var(--vy);animation:pulse 1.5s ease infinite;}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.85)}}
+.spinner{width:15px;height:15px;border:2px solid rgba(26,31,113,.15);border-top-color:var(--vb);border-radius:50%;animation:spin .7s linear infinite;display:inline-block;vertical-align:middle;}
+@keyframes spin{to{transform:rotate(360deg)}}
+.fade-in{animation:fadeIn .28s ease;}
+@keyframes fadeIn{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+::-webkit-scrollbar{width:4px;}::-webkit-scrollbar-track{background:transparent;}::-webkit-scrollbar-thumb{background:var(--bdrb);border-radius:2px;}
+.tab-row{display:flex;gap:2px;background:var(--surf2);border-radius:8px;padding:3px;border:1px solid var(--bdr);}
+.tab-btn{padding:5px 12px;border-radius:6px;font-size:12px;font-weight:500;cursor:pointer;border:none;background:transparent;color:var(--txtm);font-family:'Figtree',sans-serif;transition:all .15s;}
+.tab-btn.active{background:var(--vb);color:#fff;}
+</style>
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+  <div class="sb-logo">
+    <div class="vis-stripe"><span></span><span></span><span></span></div>
+    <div><div class="logo-mark">Campaign<span>IQ</span></div><div class="logo-sub">Visa AU · Q1 FY26</div></div>
+  </div>
+  <nav class="sb-nav">
+    <div class="nav-lbl">Main</div>
+    <div class="nav-item active" onclick="switchView('dashboard',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Dashboard</div>
+    <div class="nav-item" onclick="switchView('saliency',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22,12 18,12 15,21 9,3 6,12 2,12"/></svg>Brand Saliency</div>
+    <div class="nav-item" onclick="switchView('mama',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19V6l12-3v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="15" r="3"/></svg>MAMA Awards<span class="nav-badge">Event</span></div>
+    <div class="nav-item" onclick="switchView('datatable',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="9" x2="9" y2="21"/></svg>Data Table</div>
+    <div class="nav-item" onclick="switchView('analysis',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>AI Analysis</div>
+    <div class="nav-lbl">Reports</div>
+    <div class="nav-item" onclick="switchView('reports',this)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg>Reports<span class="nav-badge" id="report-count">2</span></div>
+  </nav>
+  <div class="sb-mkts">
+    <div class="sb-mkts-ttl">Campaigns</div>
+    <div class="sb-mkt"><span class="sb-mkt-flag">✈️</span><span class="sb-mkt-name">Travel like Jennie</span><span class="sb-mkt-count">CM49</span></div>
+    <div class="sb-mkt"><span class="sb-mkt-flag">🌐</span><span class="sb-mkt-name">ING | Tripadvisor</span><span class="sb-mkt-count">CM50</span></div>
+    <div class="sb-mkt"><span class="sb-mkt-flag">🦘</span><span class="sb-mkt-name">Taronga Zoo</span><span class="sb-mkt-count">Q3</span></div>
+  </div>
+</aside>
+<div class="main">
+  <div class="topbar">
+    <div>
+      <div class="topbar-title" id="view-title">Campaign Analytics — Australia Q1 FY26</div>
+      <div class="topbar-sub" id="view-sub">3 CAMPAIGNS · OCT–DEC 2025 · n=1,300 · AP INSIGHTS & ANALYTICS</div>
+    </div>
+    <div class="topbar-r">
+      <button class="btn btn-p" onclick="switchView('analysis',null)"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>Ask AI</button>
+    </div>
+  </div>
+  <div class="content">
+
+    <!-- DASHBOARD -->
+    <div id="view-dashboard" class="fade-in">
+      <div class="sec-head">
+        <span class="sec-title">Campaign Overview — Australia</span>
+        <span class="sec-sub">Q1 FY26 · 3 ACTIVE CAMPAIGNS · OCT–DEC 2025</span>
+      </div>
+      <div class="cmp-grid" id="cmp-grid"></div>
+      <div id="cmp-detail" style="display:none"></div>
+      <div class="two-col" style="margin-top:4px;">
+        <div class="panel">
+          <div class="panel-hdr">
+            <div class="panel-ttl"><span style="width:7px;height:7px;border-radius:50%;background:var(--vy);display:inline-block"></span>Segment Recall Performance</div>
+            <div class="tab-row">
+              <button class="tab-btn active" onclick="toggleSegView(this,'recall')">Campaign Recall</button>
+              <button class="tab-btn" onclick="toggleSegView(this,'branding')">Branding</button>
+            </div>
+          </div>
+          <div class="panel-body" id="seg-panel-body"></div>
+        </div>
+        <div class="ai-chat">
+          <div class="panel-hdr">
+            <div class="panel-ttl"><div class="pulse-dot"></div>AI Assistant</div>
+            <div style="font-size:10.5px;font-family:'IBM Plex Mono',monospace;color:var(--txtm)">Powered by Claude</div>
+          </div>
+          <div class="chat-msgs" id="chat-messages">
+            <div class="chat-msg"><div class="chat-av av-ai">AI</div><div class="chat-bubble ai">Hi! I've analysed <strong>3 Visa Australia Q1 FY26 campaigns</strong> — Travel like Jennie, ING|Tripadvisor, and Taronga Zoo. Click any campaign card to drill in, or ask me anything below.</div></div>
+          </div>
+          <div class="chat-in-row">
+            <input class="chat-in" id="chat-input" type="text" placeholder="e.g. Which campaign had the best PCB uplift? Why did ING|TripAdvisor underperform?…" onkeydown="if(event.key==='Enter')sendChat('chat-input','chat-messages')">
+            <button class="chat-send-btn" id="chat-send-btn" onclick="sendChat('chat-input','chat-messages')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9 22,2"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BRAND SALIENCY -->
+    <div id="view-saliency" style="display:none" class="fade-in">
+      <div class="section-heading">Brand & Ad Saliency</div>
+      <div class="section-sub">COMPETITIVE TRACKING · Q1 FY26 · DEC'25 PEAK DATA</div>
+      <div class="saliency-grid">
+        <div class="sal-card">
+          <div class="sal-title">Top-of-Mind Brand Awareness — Dec'25</div>
+          <div class="sal-row"><span class="sal-brand" style="font-weight:700;color:var(--vb)">🔵 Visa</span><div class="sal-track"><div class="sal-fill" style="width:100%;background:#1A1F71;"></div></div><span class="sal-val" style="color:#1A1F71;font-weight:700;">34%</span></div>
+          <div class="sal-row"><span class="sal-brand">PayPal</span><div class="sal-track"><div class="sal-fill" style="width:59%;background:#888780;"></div></div><span class="sal-val">20%</span></div>
+          <div class="sal-row"><span class="sal-brand">Mastercard</span><div class="sal-track"><div class="sal-fill" style="width:29%;background:#5F5E5A;"></div></div><span class="sal-val">10%</span></div>
+          <div class="sal-row"><span class="sal-brand">Apple Pay</span><div class="sal-track"><div class="sal-fill" style="width:12%;background:#B4B2A9;"></div></div><span class="sal-val">4%</span></div>
+          <div class="sal-row"><span class="sal-brand">Afterpay</span><div class="sal-track"><div class="sal-fill" style="width:21%;background:#993C1D;"></div></div><span class="sal-val">7%</span></div>
+          <div class="sal-row"><span class="sal-brand">AmEx</span><div class="sal-track"><div class="sal-fill" style="width:9%;background:#D3D1C7;"></div></div><span class="sal-val">3%</span></div>
+          <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--bdr);font-size:11.5px;color:var(--txts);line-height:1.6;">Visa TOM surged from <strong>23% in Oct</strong> to <strong>34% in Dec</strong> — the highest in the tracked period — despite below-norm campaign recall. PayPal and Afterpay both declined.</div>
+        </div>
+        <div class="sal-card">
+          <div class="sal-title">Advertisement Saliency — Dec'25</div>
+          <div class="sal-row"><span class="sal-brand" style="font-weight:700;color:var(--vb)">🔵 Visa</span><div class="sal-track"><div class="sal-fill" style="width:100%;background:#1A1F71;"></div></div><span class="sal-val" style="color:#1A1F71;font-weight:700;">21%</span></div>
+          <div class="sal-row"><span class="sal-brand">Mastercard</span><div class="sal-track"><div class="sal-fill" style="width:90%;background:#5F5E5A;"></div></div><span class="sal-val">19%</span></div>
+          <div class="sal-row"><span class="sal-brand">AmEx</span><div class="sal-track"><div class="sal-fill" style="width:81%;background:#B4B2A9;"></div></div><span class="sal-val">17%</span></div>
+          <div class="sal-row"><span class="sal-brand">Apple Pay</span><div class="sal-track"><div class="sal-fill" style="width:76%;background:#888780;"></div></div><span class="sal-val">16%</span></div>
+          <div class="sal-row"><span class="sal-brand">PayPal</span><div class="sal-track"><div class="sal-fill" style="width:76%;background:#993C1D;"></div></div><span class="sal-val">16%</span></div>
+          <div class="sal-row"><span class="sal-brand">Afterpay</span><div class="sal-track"><div class="sal-fill" style="width:62%;background:#D3D1C7;"></div></div><span class="sal-val">13%</span></div>
+          <div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--bdr);font-size:11.5px;color:var(--txts);line-height:1.6;">All brands improved ad saliency in Dec. Mastercard's pre-sale blitz (20–25 events) and AmEx's ARIA/Oasis activations raised the competitive floor across the board.</div>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:4px;">
+        <div class="panel-hdr"><div class="panel-ttl">Q1 FY26 Competitor Activities</div></div>
+        <div class="panel-body">
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px;">
+            <div>
+              <div style="font-size:12px;font-weight:700;color:var(--vb);margin-bottom:8px;">🔴 Mastercard — Pre-Sale Blitz & Experiences</div>
+              <div style="font-size:12px;color:var(--txts);line-height:1.7;">Ran 20–25 pre-sale events (Oct–Dec) anchored to major artists: 5 Seconds of Summer, Conan Gray, Dave and Laura Ramoso. Also hosted <em>Team Priceless</em> F1 fan experience with McLaren, an exclusive tennis clinic ahead of the Australian Open, and the first-ever Vogue Forces of Fashion event in Sydney.</div>
+            </div>
+            <div>
+              <div style="font-size:12px;font-weight:700;color:var(--vb);margin-bottom:8px;">🟢 American Express — Red Carpet to Exclusive Lounges</div>
+              <div style="font-size:12px;color:var(--txts);line-height:1.7;">Sponsored the Crown Australian Open Golf, presented the 40th Anniversary Hamilton Island Race Week with an exclusive Amex Lounge, headlined the 2025 ARIA Fan Zone with red-carpet access, and provided elevated Platinum Card access to an Oasis concert at Accor Stadium.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAMA AWARDS -->
+    <div id="view-mama" style="display:none" class="fade-in">
+      <div class="section-heading">MAMA Awards Event Analysis</div>
+      <div class="section-sub">MNET ASIAN MUSIC AWARDS 2025 · BRAND IMPACT ASSESSMENT</div>
+      <div class="mama-grid">
+        <div class="mama-seg"><div class="mama-seg-name">Mass Consumers</div><div class="mama-aware">39%</div><div class="mama-sub">event aware</div><div class="mama-watched">20% watched/attended</div></div>
+        <div class="mama-seg" style="border-color:var(--vb);background:rgba(26,31,113,.04);"><div class="mama-seg-name" style="color:var(--vb);">Gen Z ★</div><div class="mama-aware" style="color:var(--vb);">73%</div><div class="mama-sub">event aware</div><div class="mama-watched">44% watched/attended</div></div>
+        <div class="mama-seg"><div class="mama-seg-name">Music Enthusiasts</div><div class="mama-aware">57%</div><div class="mama-sub">event aware</div><div class="mama-watched">28% watched/attended</div></div>
+        <div class="mama-seg"><div class="mama-seg-name">Affluent</div><div class="mama-aware">38%</div><div class="mama-sub">event aware</div><div class="mama-watched">21% watched/attended</div></div>
+        <div class="mama-seg" style="border-color:var(--vb);background:rgba(26,31,113,.04);"><div class="mama-seg-name" style="color:var(--vb);">Gen Z Music Enth.</div><div class="mama-aware" style="color:var(--vb);">75%</div><div class="mama-sub">event aware</div><div class="mama-watched">44% watched/attended</div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+        <div class="insight-box" style="border-left-color:var(--green);">
+          <div style="font-size:12px;font-weight:700;color:var(--green);margin-bottom:6px;">✓ Mass Consumers — Uplift Observed</div>
+          <div class="insight-text">Among Mass Consumers aware of MAMA Awards, uplifts were recorded across all four KPIs: Relevance (brand meaningful in my life), Exclusive Experiences, Offers Privileges/Benefits, and Concert Association with Visa. Watched/attended consumers showed the same pattern. Overall Preference (PCB) showed directional improvement but did not reach statistical threshold at 90% confidence.</div>
+        </div>
+        <div class="insight-box" style="border-left-color:var(--red);">
+          <div style="font-size:12px;font-weight:700;color:var(--red);margin-bottom:6px;">✗ Gen Z — No Uplift Despite High Awareness</div>
+          <div class="insight-text">Despite 73% awareness and 44% viewership — the highest of any segment — no statistically significant KPI uplift was detected for Gen Z. Relevance, Exclusive Experiences, Offers Privileges, Concert Association with Visa, and Overall Preference all showed no uplift. This suggests the MAMA sponsorship is not translating into measurable brand perception shift for this cohort.</div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="panel-hdr"><div class="panel-ttl">Primary engagement driver across all segments</div></div>
+        <div class="panel-body">
+          <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;">
+            <div style="text-align:center;background:var(--surf2);border:1px solid var(--bdr);border-radius:8px;padding:12px;"><div style="font-family:'DM Serif Display',serif;font-size:22px;color:var(--vb);">22%</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:var(--txtm);margin-top:4px;">Saw posts on social media</div><div style="font-size:11px;color:var(--txts);margin-top:4px;">Mass Consumers</div></div>
+            <div style="text-align:center;background:var(--surf2);border:1px solid var(--bdr);border-radius:8px;padding:12px;"><div style="font-family:'DM Serif Display',serif;font-size:22px;color:var(--vb);">38%</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:var(--txtm);margin-top:4px;">Saw posts on social media</div><div style="font-size:11px;color:var(--txts);margin-top:4px;">Gen Z</div></div>
+            <div style="text-align:center;background:var(--surf2);border:1px solid var(--bdr);border-radius:8px;padding:12px;"><div style="font-family:'DM Serif Display',serif;font-size:22px;color:var(--vb);">36%</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:var(--txtm);margin-top:4px;">Saw ads about it</div><div style="font-size:11px;color:var(--txts);margin-top:4px;">Gen Z</div></div>
+            <div style="text-align:center;background:var(--surf2);border:1px solid var(--bdr);border-radius:8px;padding:12px;"><div style="font-family:'DM Serif Display',serif;font-size:22px;color:var(--vb);">40%</div><div style="font-size:10px;font-family:'IBM Plex Mono',monospace;color:var(--txtm);margin-top:4px;">Saw ads about it</div><div style="font-size:11px;color:var(--txts);margin-top:4px;">Gen Z Music Enth.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DATA TABLE -->
+    <div id="view-datatable" style="display:none" class="fade-in">
+      <div class="section-heading">Data Table</div>
+      <div class="section-sub">CAMPAIGN DIAGNOSTIC DATA · FILTERABLE BY CAMPAIGN & SEGMENT</div>
+      <div class="dt-toolbar">
+        <div class="dt-filter-group"><span class="dt-filter-lbl">Campaign</span>
+          <select class="dt-select" id="dt-campaign" onchange="renderTable()">
+            <option value="ALL">All Campaigns</option>
+            <option value="jennie">Travel like Jennie</option>
+            <option value="ing">ING | Tripadvisor</option>
+            <option value="taronga">Taronga Zoo</option>
+          </select>
+        </div>
+        <div class="dt-divider"></div>
+        <div class="dt-filter-group"><span class="dt-filter-lbl">Segment</span>
+          <select class="dt-select" id="dt-segment" onchange="renderTable()">
+            <option value="ALL">All Segments</option>
+            <option value="Mass Consumers">Mass Consumers</option>
+            <option value="XB Travelers">XB Travelers</option>
+            <option value="Gen Z">Gen Z</option>
+            <option value="Gen Z+Y">Gen Z+Y</option>
+            <option value="Music Enthusiasts">Music Enthusiasts</option>
+          </select>
+        </div>
+        <button class="dt-export-btn" onclick="exportCSV()"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>Export CSV</button>
+      </div>
+      <div class="dt-wrap">
+        <div class="dt-info-bar"><span class="dt-info-text" id="dt-info-text">Showing all rows</span></div>
+        <div class="dt-scroll"><table class="dt-table" id="dt-table"></table></div>
+        <div class="dt-pagination"><span class="dt-page-info" id="dt-page-info">Page 1 of 1</span><div class="dt-page-btns" id="dt-page-btns"></div></div>
+      </div>
+    </div>
+
+    <!-- REPORTS -->
+    <div id="view-reports" style="display:none" class="fade-in">
+      <div class="section-heading">Uploaded Reports</div>
+      <div class="section-sub">Q1 FY26 SOURCE DOCUMENTS</div>
+      <div class="report-list">
+        <div class="report-item active-r"><div class="r-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div><div style="flex:1;min-width:0"><div class="r-name">AU_Visa_AP_Campaign_Measurement_Report_Q1FY26_v2.pdf</div><div class="r-meta">47 slides · Campaign measurement framework, 3 campaign decks, MAMA event analysis, competitor landscape</div></div><span class="status-ok">Indexed</span></div>
+        <div class="report-item"><div class="r-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14,2 14,8 20,8"/></svg></div><div style="flex:1;min-width:0"><div class="r-name">AU_Topline_Report_Jan_26.xlsx</div><div class="r-meta">8 sheets · ExplanationLegends, Options, Campaign Overview, Travel like Jennie, ING|Tripadvisor, MasterCard Click to Pay, CommBank AFC</div></div><span class="status-ok">Indexed</span></div>
+      </div>
+    </div>
+
+    <!-- AI ANALYSIS -->
+    <div id="view-analysis" style="display:none" class="fade-in">
+      <div class="section-heading">AI Deep Analysis</div>
+      <div class="section-sub">POWERED BY CLAUDE · FULL REPORT CONTEXT · Q1 FY26</div>
+      <div class="ai-chat" style="height:520px;">
+        <div class="panel-hdr">
+          <div class="panel-ttl"><div class="pulse-dot"></div>Deep Analysis Mode</div>
+          <div style="font-size:10.5px;font-family:'IBM Plex Mono',monospace;color:var(--txtm)">3 campaigns · full Excel + PDF context</div>
+        </div>
+        <div class="chat-msgs" id="analysis-messages" style="max-height:420px;">
+          <div class="chat-msg"><div class="chat-av av-ai">AI</div><div class="chat-bubble ai">I have full access to all <strong>Visa Australia Q1 FY26 data</strong>. Ask me to:<br><br>• Compare campaign performance across <strong>Travel like Jennie vs ING|Tripadvisor vs Taronga Zoo</strong><br>• Explain why <strong>ING|Tripadvisor branding fell to 0%</strong> for ING<br>• Analyse <strong>MAMA Awards event impact</strong> on brand perception<br>• Identify recommendations for <strong>Q2 FY26 planning</strong></div></div>
+        </div>
+        <div class="chat-in-row">
+          <input class="chat-in" id="analysis-input" type="text" placeholder="e.g. Why did Travel like Jennie succeed where ING|Tripadvisor failed? What should Visa do next quarter?…" onkeydown="if(event.key==='Enter')sendChat('analysis-input','analysis-messages')">
+          <button class="chat-send-btn" id="analysis-send-btn" onclick="sendChat('analysis-input','analysis-messages')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22,2 15,22 11,13 2,9 22,2"/></svg></button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+<script>
+// ── REAL VISA AU Q1 FY26 DATA ──────────────────────────────────────────────
+
+const CAMPAIGNS = [
+  {
+    id: 'jennie',
+    brand: 'Travel like Jennie',
+    logo: '✈️',
+    type: 'Visa Campaign · CM49 · Digital',
+    period: '24 Nov – 31 Dec 2025',
+    audience: 'K-pop fans, Gen Z · Mass Consumers',
+    pcbUplift: '+15–17%',
+    pcbStatus: 'up',
+    recall_overall: '17%',
+    recall_norm: '22%',
+    recall_status: 'down',
+    appeal: '64%',
+    appeal_norm: '46%',
+    appeal_status: 'up',
+    keyMessage: 'Brand enables me to be everywhere I want to be',
+    segments: [
+      { name:'Mass Consumers', recall:'17%', norm:'22%', branding:'30%', brandNorm:'27%', pcb:'+15%', pcbStatus:'up', relevance:'+14%', relStatus:'up', intent:'n/s', intentStatus:'flat' },
+      { name:'XB Travelers',   recall:'26%', norm:'32%', branding:'31%', brandNorm:'22%', pcb:'+17%', pcbStatus:'up', relevance:'n/s', relStatus:'flat', intent:'n/s', intentStatus:'flat' },
+      { name:'Gen Z',          recall:'25%', norm:'22%', branding:'28%', brandNorm:'27%', pcb:'low base', pcbStatus:'na', relevance:'low base', relStatus:'na', intent:'low base', intentStatus:'na' },
+      { name:'Gen Z+Y',        recall:'26%', norm:'22%', branding:'33%', brandNorm:'27%', pcb:'+12%', pcbStatus:'up', relevance:'+7%', relStatus:'up', intent:'n/s', intentStatus:'flat' },
+      { name:'Music Enthusiasts', recall:'25%', norm:'22%', branding:'31%', brandNorm:'27%', pcb:'—', pcbStatus:'flat', relevance:'—', relStatus:'flat', intent:'—', intentStatus:'flat' },
+    ],
+    diagnostics: [
+      { label:'Campaign Recall',    actual:17, norm:22, status:'down' },
+      { label:'Branding (Visa)',    actual:30, norm:27, status:'flat' },
+      { label:'Ease of Understanding', actual:59, norm:66, status:'flat' },
+      { label:'Key Message',        actual:32, norm:43, status:'down' },
+      { label:'Relevancy',          actual:51, norm:43, status:'up' },
+      { label:'Appeal',             actual:64, norm:46, status:'up' },
+    ],
+    secondary: [
+      { metric:'Exclusive perks (Mass)', uplift:'+15%', status:'up' },
+      { metric:'Exclusive perks (XB)',   uplift:'+10%', status:'up' },
+      { metric:'Value (Mass)',           uplift:'+16%', status:'up' },
+      { metric:'Excl. experiences (Mass)', uplift:'+10%', status:'up' },
+    ],
+    insight: 'PCB (Preference) significantly uplifted across Mass Consumers (+15%), XB Travelers (+17%), and Gen Z+Y (+12%). Campaign recall sits below norm but the creative scores exceptionally on appeal (64% vs 46% norm) — recallers genuinely enjoy the Jennie creative. Key message comprehension is below norm, suggesting awareness building without full narrative cut-through. The 6s and 30s cuts perform on par.',
+  },
+  {
+    id: 'ing',
+    brand: 'ING | Tripadvisor',
+    logo: '🌐',
+    type: 'Co-marketing · CM50 · Digital',
+    period: '1 Dec 2025 – 31 Jan 2026',
+    audience: 'XB Travelers · ING Cardholders',
+    pcbUplift: 'No uplift',
+    pcbStatus: 'flat',
+    recall_overall: '31%',
+    recall_norm: '32%',
+    recall_status: 'flat',
+    appeal: '41%',
+    appeal_norm: '44%',
+    appeal_status: 'flat',
+    keyMessage: 'Brand partnered with TripAdvisor — 20% discount on bookings',
+    segments: [
+      { name:'XB Travelers', recall:'31%', norm:'32%', branding:'10%', brandNorm:'22%', pcb:'n/s', pcbStatus:'flat', relevance:'n/s', relStatus:'flat', intent:'n/s', intentStatus:'flat' },
+    ],
+    diagnostics: [
+      { label:'Campaign Recall',    actual:31, norm:32, status:'flat' },
+      { label:'Branded Recall (ING)', actual:0,  norm:8,  status:'down' },
+      { label:'Branded Recall (Visa)', actual:3, norm:8,  status:'down' },
+      { label:'Branding (ING)',     actual:0,  norm:22, status:'down' },
+      { label:'Branding (Visa)',    actual:10, norm:22, status:'down' },
+      { label:'Ease of Understanding', actual:58, norm:70, status:'down' },
+      { label:'Key Message',        actual:32, norm:44, status:'down' },
+      { label:'CTA (Book Now)',     actual:22, norm:45, status:'down' },
+      { label:'Relevancy',          actual:55, norm:70, status:'down' },
+      { label:'Appeal',             actual:41, norm:44, status:'flat' },
+    ],
+    secondary: [
+      { metric:'Best for XB', uplift:'n/s', status:'flat' },
+    ],
+    insight: 'No KPI uplift observed. Campaign recall aligns with norm at 31%, but Visa branding (3%) and ING branding (0%) both critically underperform their 8% benchmark. Recallers cannot identify which brands are being advertised — co-branding has created attribution confusion. The CTA (Book Now) registered with only 22% vs a 45% norm, and relevancy dropped to 55% vs a 70% norm. The creative is failing at the most fundamental level: brand identification.',
+  },
+  {
+    id: 'taronga',
+    brand: 'Taronga Zoo: Tap to Love',
+    logo: '🦘',
+    type: 'Visa Campaign · Digital',
+    period: '18 Sep – 30 Oct 2025',
+    audience: 'Gen Z · Millennials',
+    pcbUplift: 'No uplift',
+    pcbStatus: 'flat',
+    recall_overall: '24%',
+    recall_norm: '22%',
+    recall_status: 'flat',
+    appeal: '42%',
+    appeal_norm: '45%',
+    appeal_status: 'flat',
+    keyMessage: 'Brand partners with zoo · sustainability via conservation',
+    segments: [
+      { name:'Gen Z+Y', recall:'24%', norm:'22%', branding:'15%', brandNorm:'28%', pcb:'n/s', pcbStatus:'flat', relevance:'n/s', relStatus:'flat', intent:'—', intentStatus:'flat' },
+    ],
+    diagnostics: [
+      { label:'Campaign Recall',    actual:24, norm:22, status:'flat' },
+      { label:'Branded Recall (Visa)', actual:3, norm:8, status:'down' },
+      { label:'Branded Recall (Taronga)', actual:1, norm:8, status:'down' },
+      { label:'Branding (Visa)',    actual:15, norm:28, status:'down' },
+      { label:'Ease of Understanding', actual:70, norm:66, status:'flat' },
+      { label:'Msg: Zoo partnership', actual:46, norm:42, status:'flat' },
+      { label:'Msg: Sustainability', actual:51, norm:42, status:'up' },
+      { label:'CTA: Tap to Pay',    actual:56, norm:41, status:'up' },
+      { label:'Relevancy',          actual:51, norm:43, status:'up' },
+      { label:'Appeal',             actual:42, norm:45, status:'flat' },
+    ],
+    secondary: [
+      { metric:'Connected to the brand (Gen Z+Y)', uplift:'+10%', status:'up' },
+      { metric:'Sense of pride (Gen Z+Y)',          uplift:'n/s',  status:'flat' },
+    ],
+    insight: 'No PCB or primary KPI uplift. However, "Connected to the brand" recorded a meaningful +10% uplift — the sponsorship is building emotional resonance for Visa with Gen Z+Y. The sustainability message (51% vs 42% norm) and Tap-to-Pay CTA (56% vs 41% norm) resonated strongly with recallers. The major weakness: Visa branding at only 15% vs a 28% norm. With limited Visa visual cues in the creative, the campaign builds zoo affinity but not Visa attribution.',
+  },
+];
+
+// TABLE DATA — all diagnostic rows
+const TABLE_ROWS = [];
+CAMPAIGNS.forEach(c => {
+  c.diagnostics.forEach(d => {
+    c.segments.forEach(s => {
+      TABLE_ROWS.push({
+        campaign: c.brand,
+        campaignId: c.id,
+        segment: s.name,
+        metric: d.label,
+        actual: d.actual + '%',
+        norm: d.norm + '%',
+        status: d.status,
+        pcb: s.pcb,
+        pcbStatus: s.pcbStatus,
+      });
+    });
+  });
+});
+
+let activeCmp = null;
+let segViewMode = 'recall';
+let dtPage = 1;
+const DT_PER_PAGE = 15;
+
+// ── RENDER CAMPAIGN GRID ───────────────────────────────────────────────────
+function renderGrid() {
+  const container = document.getElementById('cmp-grid');
+  container.innerHTML = CAMPAIGNS.map(c => cmpCardHTML(c)).join('');
+}
+
+function cmpCardHTML(c) {
+  const pcbCls = c.pcbStatus === 'up' ? 'badge-up' : c.pcbStatus === 'down' ? 'badge-down' : 'badge-flat';
+  const recallCls = c.recall_status === 'up' ? 'delta-up' : c.recall_status === 'down' ? 'delta-down' : 'delta-flat';
+  const appealCls = c.appeal_status === 'up' ? 'delta-up' : c.appeal_status === 'down' ? 'delta-down' : 'delta-flat';
+  return `
+  <div class="cmp-card ${activeCmp===c.id?'selected':''}" onclick="openCampaign('${c.id}')">
+    <div class="cmp-status"></div>
+    <div class="cmp-hdr">
+      <div class="cmp-logo">${c.logo}</div>
+      <div style="flex:1;min-width:0">
+        <div class="cmp-brand">${c.brand}</div>
+        <div class="cmp-cname">${c.type}</div>
+        <div class="cmp-status-badge"><span class="cmp-status-dot"></span>${c.period}</div>
+      </div>
+      <div class="cmp-mkt-pill">🇦🇺 AU</div>
+    </div>
+    <div class="cmp-body">
+      <div class="cmp-section-lbl">Primary KPI Impact</div>
+      <div class="kpi-tiles">
+        <div class="kpi-tile">
+          <div class="kpi-tile-val">${c.pcbUplift}</div>
+          <div class="kpi-tile-lbl">PCB Uplift</div>
+          <div class="kpi-tile-delta"><span class="uplift-badge ${pcbCls}">${c.pcbStatus==='up'?'▲ Significant':c.pcbStatus==='flat'?'↔ No uplift':'↓'}</span></div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-tile-val">${c.recall_overall}</div>
+          <div class="kpi-tile-lbl">Campaign Recall</div>
+          <div class="kpi-tile-delta ${recallCls}">norm: ${c.recall_norm}</div>
+        </div>
+        <div class="kpi-tile">
+          <div class="kpi-tile-val">${c.appeal}</div>
+          <div class="kpi-tile-lbl">Appeal</div>
+          <div class="kpi-tile-delta ${appealCls}">norm: ${c.appeal_norm}</div>
+        </div>
+      </div>
+      <div class="cmp-section-lbl">Campaign Diagnostics</div>
+      <div class="cmpd-rows">
+        ${c.diagnostics.slice(0,2).map(d => {
+          const cls = d.status==='up'?'cmpd-bar-fill-s':d.status==='down'?'cmpd-bar-fill-s':'cmpd-bar-fill-s';
+          const col = d.status==='up'?'var(--green)':d.status==='down'?'var(--red)':'var(--vb)';
+          return `<div class="cmpd-row">
+            <div class="cmpd-row-top">
+              <span class="cmpd-row-name">${d.label}</span>
+              <div class="cmpd-row-vals">
+                <span class="cmpd-val seen" style="color:${col}">${d.actual}%</span>
+                <span class="cmpd-vs">vs norm</span>
+                <span class="cmpd-val ns">${d.norm}%</span>
+              </div>
+            </div>
+            <div class="cmpd-bar-wrap">
+              <span class="cmpd-bar-lbl" style="width:18px;color:${col};font-weight:700">A</span>
+              <div class="cmpd-bar-track"><div class="cmpd-bar-fill-s" style="width:${d.actual}%;background:${col};"></div></div>
+              <span class="cmpd-bar-lbl" style="width:28px;text-align:right">${d.actual}%</span>
+            </div>
+            <div class="cmpd-bar-wrap" style="margin-top:3px">
+              <span class="cmpd-bar-lbl" style="width:18px;color:var(--txtm)">N</span>
+              <div class="cmpd-bar-track"><div class="cmpd-bar-fill-ns" style="width:${d.norm}%"></div></div>
+              <span class="cmpd-bar-lbl" style="width:28px;text-align:right">${d.norm}%</span>
+            </div>
+          </div>`;
+        }).join('')}
+      </div>
+      <div style="display:flex;align-items:center;">
+        <button class="cmp-view-btn" onclick="event.stopPropagation();openCampaign('${c.id}')">${activeCmp===c.id?'▲ Close':'▼ Full Drilldown'}</button>
+      </div>
+    </div>
+  </div>`;
+}
+
+function openCampaign(id) {
+  activeCmp = activeCmp === id ? null : id;
+  renderGrid();
+  const p = document.getElementById('cmp-detail');
+  if (!activeCmp) { p.style.display = 'none'; return; }
+  const c = CAMPAIGNS.find(x => x.id === id);
+  p.style.display = '';
+  p.className = 'cmp-detail fade-in';
+
+  const segTabsHTML = c.segments.map((s,i) =>
+    `<button class="tab-btn ${i===0?'active':''}" onclick="switchSegTab(this,'${c.id}',${i})">${s.name}</button>`
+  ).join('');
+
+  p.innerHTML = `
+  <div class="cd-hdr">
+    <div class="cd-logo">${c.logo}</div>
+    <div style="flex:1">
+      <div class="cd-title">${c.brand}</div>
+      <div class="cd-meta">🇦🇺 Australia · ${c.period} · ${c.audience}</div>
+    </div>
+    <button class="cd-close" onclick="openCampaign('${c.id}')">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <div class="cd-body">
+    <div class="insight-box"><div class="insight-text">${c.insight}</div></div>
+
+    <div>
+      <div class="cd-section-title">Segment breakdown</div>
+      <div class="tab-row" style="margin-bottom:14px;">${segTabsHTML}</div>
+      <div id="seg-kpi-detail-${c.id}">${renderSegDetail(c, 0)}</div>
+    </div>
+
+    <div>
+      <div class="cd-section-title">Full campaign diagnostics — all segments aggregate</div>
+      <div class="diag-grid">
+        <div class="diag-card">
+          ${c.diagnostics.slice(0, Math.ceil(c.diagnostics.length/2)).map(d => diagRowHTML(d)).join('')}
+        </div>
+        <div class="diag-card">
+          ${c.diagnostics.slice(Math.ceil(c.diagnostics.length/2)).map(d => diagRowHTML(d)).join('')}
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="cd-section-title">Secondary metrics</div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;">
+        ${c.secondary.map(s => {
+          const cls = s.status==='up'?'badge-up':s.status==='down'?'badge-down':'badge-flat';
+          return `<div style="background:var(--surf2);border:1px solid var(--bdr);border-radius:8px;padding:10px 14px;display:flex;align-items:center;gap:10px;"><span style="font-size:12px;color:var(--txts);">${s.metric}</span><span class="uplift-badge ${cls}">${s.uplift}</span></div>`;
+        }).join('')}
+      </div>
+    </div>
+  </div>`;
+  setTimeout(() => p.scrollIntoView({behavior:'smooth',block:'nearest'}), 50);
+}
+
+function diagRowHTML(d) {
+  const col = d.status==='up'?'var(--green)':d.status==='down'?'var(--red)':'var(--vb)';
+  return `<div class="diag-bar-row">
+    <span class="diag-lbl">${d.label}</span>
+    <div class="diag-bars">
+      <div class="diag-bar-wrap">
+        <span class="diag-bar-tag" style="color:${col};font-weight:700">A</span>
+        <div class="diag-bar-track"><div class="diag-bar-fill" style="width:${d.actual}%;background:${col};"></div></div>
+        <span class="diag-bar-val" style="color:${col}">${d.actual}%</span>
+      </div>
+      <div class="diag-bar-wrap">
+        <span class="diag-bar-tag" style="color:var(--txtm)">N</span>
+        <div class="diag-bar-track"><div class="diag-bar-fill" style="width:${d.norm}%;background:var(--bdrb);"></div></div>
+        <span class="diag-bar-val">${d.norm}%</span>
+      </div>
+    </div>
+  </div>`;
+}
+
+function renderSegDetail(c, segIdx) {
+  const s = c.segments[segIdx];
+  if (!s) return '';
+  const items = [
+    { label:'PCB (Preference)', val:s.pcb, status:s.pcbStatus },
+    { label:'Relevance', val:s.relevance, status:s.relStatus },
+    { label:'Intent (leisure XB)', val:s.intent, status:s.intentStatus },
+    { label:'Campaign Recall', val:s.recall + ' (norm: '+s.norm+')', status: parseInt(s.recall)>=parseInt(s.norm)?'flat':'down' },
+    { label:'Branding (Visa)', val:s.branding + ' (norm: '+s.brandNorm+')', status: parseInt(s.branding)>=parseInt(s.brandNorm)?'flat':'down' },
+  ];
+  return `<div class="cd-kpi-group">
+    ${items.map(item => {
+      const cls = item.status==='up'?'diff-up':item.status==='down'?'diff-down':'diff-flat';
+      const gold = item.status === 'up';
+      return `<div class="cd-kpi-tile ${gold?'gold':''}">
+        <div class="cd-kpi-seen">${item.val}</div>
+        <div class="cd-kpi-lbl-main">${item.label}</div>
+        <div class="cd-kpi-diff ${gold?'':cls}">${item.status==='up'?'▲ Uplifted':item.status==='down'?'↓ Below norm':'↔ No uplift'}</div>
+      </div>`;
+    }).join('')}
+  </div>`;
+}
+
+function switchSegTab(btn, campId, segIdx) {
+  btn.closest('.tab-row').querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  const c = CAMPAIGNS.find(x => x.id === campId);
+  document.getElementById(`seg-kpi-detail-${campId}`).innerHTML = renderSegDetail(c, segIdx);
+}
+
+// ── SEGMENT PANEL ──────────────────────────────────────────────────────────
+function renderSegPanel() {
+  const rows = [
+    { label:'Mass Consumers', recall:17, norm:22, branding:30 },
+    { label:'XB Travelers',   recall:26, norm:32, branding:31 },
+    { label:'Gen Z',          recall:25, norm:22, branding:28 },
+    { label:'Gen Z+Y (Taronga)', recall:24, norm:22, branding:15 },
+    { label:'Music Enthusiasts', recall:25, norm:22, branding:31 },
+  ];
+  const body = document.getElementById('seg-panel-body');
+  body.innerHTML = rows.map(r => {
+    const val = segViewMode === 'recall' ? r.recall : r.branding;
+    const norm = segViewMode === 'recall' ? r.norm : (segViewMode==='recall'?r.norm:27);
+    const col = val >= norm ? 'var(--green)' : 'var(--red)';
+    return `<div style="display:flex;flex-direction:column;gap:3px;margin-bottom:9px;">
+      <div style="display:flex;justify-content:space-between;"><span style="font-size:11.5px;color:var(--txts);">${r.label}</span><span style="font-size:11.5px;font-family:'IBM Plex Mono',monospace;color:${col};font-weight:600;">${val}%</span></div>
+      <div style="display:flex;align-items:center;gap:5px;">
+        <div style="flex:1;height:6px;background:var(--surf2);border-radius:3px;overflow:hidden;border:1px solid var(--bdr);">
+          <div style="width:${val}%;height:100%;border-radius:3px;background:${col};transition:width .8s ease;"></div>
+        </div>
+        <span style="font-size:10px;color:var(--txtm);font-family:'IBM Plex Mono',monospace;">n:${norm}%</span>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function toggleSegView(btn, mode) {
+  btn.closest('.tab-row').querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  segViewMode = mode;
+  renderSegPanel();
+}
+
+// ── DATA TABLE ─────────────────────────────────────────────────────────────
+function getTableRows() {
+  const camp = document.getElementById('dt-campaign')?.value || 'ALL';
+  const seg  = document.getElementById('dt-segment')?.value  || 'ALL';
+  return TABLE_ROWS.filter(r =>
+    (camp === 'ALL' || r.campaignId === camp) &&
+    (seg  === 'ALL' || r.segment   === seg)
+  );
+}
+
+function renderTable() {
+  const rows = getTableRows();
+  const total = rows.length;
+  const pages = Math.max(1, Math.ceil(total / DT_PER_PAGE));
+  if (dtPage > pages) dtPage = pages;
+  const slice = rows.slice((dtPage-1)*DT_PER_PAGE, dtPage*DT_PER_PAGE);
+  document.getElementById('dt-info-text').innerHTML = `Showing <strong>${total}</strong> rows`;
+  document.getElementById('dt-page-info').textContent = `Page ${dtPage} of ${pages}`;
+  const thead = `<thead><tr>
+    <th>Campaign</th><th>Segment</th><th>Diagnostic Metric</th>
+    <th>Actual</th><th>Norm</th><th>Status</th><th>PCB Uplift</th>
+  </tr></thead>`;
+  const tbody = '<tbody>' + slice.map(r => {
+    const sc = r.status==='up'?'var(--green)':r.status==='down'?'var(--red)':'var(--txtm)';
+    const pc = r.pcbStatus==='up'?'badge-up':r.pcbStatus==='flat'?'badge-flat':'badge-flat';
+    return `<tr class="${r.pcbStatus==='up'?'row-highlight':''}">
+      <td><span style="font-weight:600;color:var(--vb);">${r.campaign}</span></td>
+      <td><span style="font-size:11px;color:var(--txts);">${r.segment}</span></td>
+      <td><span style="color:var(--txts);">${r.metric}</span></td>
+      <td><span class="dt-val" style="color:${sc};">${r.actual}</span></td>
+      <td><span class="dt-val-muted">${r.norm}</span></td>
+      <td><span class="uplift-badge ${r.status==='up'?'badge-up':r.status==='down'?'badge-down':'badge-flat'}">${r.status==='up'?'▲ Above':r.status==='down'?'↓ Below':'~ At'} norm</span></td>
+      <td><span class="uplift-badge ${pc}">${r.pcb}</span></td>
+    </tr>`;
+  }).join('') + '</tbody>';
+  document.getElementById('dt-table').innerHTML = thead + tbody;
+  const pb = document.getElementById('dt-page-btns');
+  pb.innerHTML = `<button class="dt-page-btn" onclick="dtGo(${dtPage-1})" ${dtPage<=1?'disabled':''}>‹</button>`;
+  for (let p=1; p<=pages; p++) pb.innerHTML += `<button class="dt-page-btn ${p===dtPage?'active':''}" onclick="dtGo(${p})">${p}</button>`;
+  pb.innerHTML += `<button class="dt-page-btn" onclick="dtGo(${dtPage+1})" ${dtPage>=pages?'disabled':''}>›</button>`;
+}
+
+function dtGo(p) {
+  const rows = getTableRows();
+  const pages = Math.max(1, Math.ceil(rows.length / DT_PER_PAGE));
+  if (p < 1 || p > pages) return;
+  dtPage = p; renderTable();
+}
+
+function exportCSV() {
+  const rows = getTableRows();
+  const headers = ['Campaign','Segment','Metric','Actual','Norm','Status','PCB Uplift'];
+  const csvRows = [headers.join(','), ...rows.map(r => [r.campaign,r.segment,`"${r.metric}"`,r.actual,r.norm,r.status,r.pcb].join(','))];
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csvRows.join('\n')],{type:'text/csv'}));
+  a.download = 'VisaAU_Q1FY26_CampaignData.csv';
+  a.click();
+}
+
+// ── CLAUDE AI CHAT ─────────────────────────────────────────────────────────
+const SYSTEM_PROMPT = `You are an expert marketing analytics AI embedded in the CampaignIQ platform for Visa Australia Q1 FY26. You have complete knowledge of the following campaign data:
+
+**MEASUREMENT FRAMEWORK**: Compares KPI scores of campaign recallers vs non-recallers. Significance tested at 90% confidence. Non-recallers are matched to recallers on gender, age, affluence, working status and Visa ownership to reduce bias.
+
+**CAMPAIGN 1: Travel like Jennie (CM49)**
+- Period: 24 Nov – 31 Dec 2025 | Media: Digital only | Target: K-pop fans, Gen Z
+- Key message: "Brand enables me to be everywhere I want to be"
+- PCB (Preference) UPLIFTED: Mass Consumers +15%, XB Travelers +17%, Gen Z+Y directional
+- Relevance uplifted: Mass Consumers +14%, Gen Z+Y +7%
+- Campaign recall BELOW norm across Mass (17% vs 22%) and XB Travelers (26% vs 32%)
+- BUT appeal is WELL ABOVE norm: 64% vs 46% norm — recallers find it highly enjoyable
+- Branding at norm or above: 30% vs 27% norm (Mass), 32% vs 22% (XB Travelers)
+- Key message comprehension below norm: 32% vs 43% (Mass Consumers)
+- Secondary: Exclusive perks +15% (Mass), +10% (XB), Value +16% (Mass), Excl. experiences +10% (Mass)
+- Gen Z: insufficient base to analyze uplift, but recall and branding are in line with norms
+- Music Enthusiasts: recall 25% (at norm), appeal 65% (above norm), campaign diagnostics meet norms
+
+**CAMPAIGN 2: ING | Tripadvisor (CM50)**
+- Period: 1 Dec 2025 – 31 Jan 2026 | Media: Digital | Target: XB Travelers, ING Cardholders
+- Key message: Brand partnered with TripAdvisor, 20% discount on bookings
+- CTA: Click 'Book Now' to avail offers
+- NO UPLIFT observed on any primary KPI
+- Campaign recall on par with norm: 31% vs 32% norm
+- CRITICAL FAILURES: ING branded recall 0% (vs 8% norm), Visa branded recall 3% (vs 8% norm)
+- ING branding among recallers: 0% vs 22% norm | Visa branding: 10% vs 22% norm
+- Ease of understanding: 58% vs 70% norm | CTA recognition: 22% vs 45% norm
+- Relevancy: 55% vs 70% norm | Key message: 32% vs 44% norm
+- NOTE: Tripadvisor name was reportedly misidentified during tracking — this may have impacted results
+- Secondary metrics: No uplift for 'Best for XB'
+- All 3 ad creatives (Static 1, 2, 3) performed at norm on ad recall (30-31% vs 28% norm)
+
+**CAMPAIGN 3: Taronga Zoo: Tap to Love**
+- Period: 18 Sep – 30 Oct 2025 | Media: Digital | Target: Gen Z, Millennials
+- Key messages: (1) Brand partnering with zoo (2) Brand commits to sustainability via conservation
+- CTA: Tap to pay with brand
+- NO PCB or primary KPI uplift observed
+- Overall campaign recall meets norm: 24% (vs 22% norm)
+- WEAKNESS: Visa branded recall only 3% (vs 8% norm), Visa branding 15% (vs 28% norm)
+- Taronga Zoo branded recall: 1% (vs 8% norm)
+- STRENGTHS among recallers: Sustainability message 51% (vs 42% norm), CTA Tap to Pay 56% (vs 41% norm), Relevancy 51% (vs 43% norm)
+- Secondary uplift: Connected to the brand +10% (Gen Z+Y) — emotional resonance building
+- All 4 ad assets (Trailer, Ep1, Ep2, Ep3) performed at or above norm on ad recall
+
+**BRAND SALIENCY (Dec'25)**
+- Visa TOM: 34% (peak; was 23% in Oct'25) — PayPal 20%, Mastercard 10%, Afterpay 7%, Apple Pay 4%, AmEx 3%
+- Ad saliency Dec'25: Visa 21%, Mastercard 19%, AmEx 17%, Apple Pay 16%, PayPal 16%, Afterpay 13%
+- Despite low campaign recall, Visa's TOM awareness improved significantly in December
+
+**MAMA AWARDS EVENT ANALYSIS**
+- Gen Z: 73% aware, 44% watched/attended — but NO KPI uplift detected (relevance, excl. experiences, privileges, concert association all flat)
+- Mass Consumers: 39% aware, 20% watched — uplifts observed for Relevance, Exclusive Experiences, Privileges/Benefits, Concert Association with Visa. Overall Preference directional but not significant.
+- Music Enthusiasts: 57% aware, 28% watched
+- Gen Z Music Enthusiasts: 75% aware, 44% watched
+- Primary engagement drivers: Social media posts (22-38%) and ads (17-40%)
+
+**COMPETITOR ACTIVITIES Q1 FY26**
+- Mastercard: 20-25 pre-sale events (5SOS, Conan Gray, Dave, Laura Ramoso), Team Priceless F1 McLaren experience, tennis clinic pre-Australian Open, Vogue Forces of Fashion Sydney
+- AmEx: Crown Australian Open Golf, Hamilton Island Race Week (40th anniv.), 2025 ARIA Fan Zone, Oasis concert at Accor Stadium for Platinum members
+
+**PAYMENT LANDSCAPE**
+- BNPL regulation: New sign-ups/limit increases for Afterpay now require credit checks and income/expense questions; late fees capped
+- Merchant cost reforms: Lower surcharges on Eftpos, Mastercard, Visa; enhanced fee transparency
+- Emerging brands: CommBank wallet, ANZ wallet, Zip, Waave Wallet (Pay by Bank via NPP), Google Pay, Alipay
+
+**SAMPLE**: n=1,300 | 50/50 gender | 18-70 years | Sydney 21%, Melbourne 19%, NSW 11%, Brisbane 11%, etc. | 27% affluent (AUD 140k+)
+
+Answer questions accurately based on this data. Be specific with numbers. Highlight what worked and what didn't. Give actionable recommendations when asked. Keep responses concise but informative.`;
+
+async function sendChat(inputId, messagesId) {
+  const input = document.getElementById(inputId);
+  const v = input.value.trim();
+  if (!v) return;
+
+  const sendBtnId = inputId === 'chat-input' ? 'chat-send-btn' : 'analysis-send-btn';
+  const sendBtn = document.getElementById(sendBtnId);
+
+  appendMsg(messagesId, 'user', v);
+  input.value = '';
+  sendBtn.disabled = true;
+
+  const loadingId = 'loading-' + Date.now();
+  appendMsg(messagesId, 'loading', '<span class="spinner"></span> Analysing campaign data…', loadingId);
+
+  // Build conversation history from DOM
+  const msgEls = document.getElementById(messagesId).querySelectorAll('.chat-msg');
+  const history = [];
+  msgEls.forEach(el => {
+    const isUser = el.querySelector('.av-u');
+    const bubble = el.querySelector('.chat-bubble');
+    if (!bubble || el.querySelector('.loading-bubble')) return;
+    const text = bubble.innerText;
+    if (isUser) history.push({ role: 'user', content: text });
+    else history.push({ role: 'assistant', content: text });
+  });
+  // last message is the user's new one
+  history.push({ role: 'user', content: v });
+
+  try {
+    const resp = await fetch('https://api.anthropic.com/v1/messages', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: 'claude-sonnet-4-20250514',
+        max_tokens: 1000,
+        system: SYSTEM_PROMPT,
+        messages: history,
+      }),
+    });
+    const data = await resp.json();
+    const text = (data.content || []).map(b => b.text || '').join('');
+
+    // Remove loading
+    const loadEl = document.getElementById(loadingId);
+    if (loadEl) loadEl.closest('.chat-msg').remove();
+
+    // Format: bold **text**, bullet • → html
+    const formatted = text
+      .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+      .replace(/\n•/g, '<br>•')
+      .replace(/\n-/g, '<br>•')
+      .replace(/\n\n/g, '<br><br>')
+      .replace(/\n/g, '<br>');
+
+    appendMsg(messagesId, 'ai', formatted);
+  } catch(e) {
+    const loadEl = document.getElementById(loadingId);
+    if (loadEl) loadEl.closest('.chat-msg').remove();
+    appendMsg(messagesId, 'ai', 'Sorry, I encountered an error connecting to the AI. Please try again.');
+  }
+
+  sendBtn.disabled = false;
+}
+
+function appendMsg(cid, type, text, id) {
+  const c = document.getElementById(cid);
+  const d = document.createElement('div');
+  d.className = 'chat-msg';
+  if (id) d.id = id;
+  if (type === 'user') {
+    d.innerHTML = `<div class="chat-av av-u" style="order:2;margin-left:auto">U</div><div class="chat-bubble" style="order:1;margin-left:auto;text-align:right">${text}</div>`;
+  } else if (type === 'loading') {
+    d.innerHTML = `<div class="chat-av av-ai">AI</div><div class="chat-bubble ai loading-bubble">${text}</div>`;
+  } else {
+    d.innerHTML = `<div class="chat-av av-ai">AI</div><div class="chat-bubble ai">${text}</div>`;
+  }
+  c.appendChild(d);
+  c.scrollTop = c.scrollHeight;
+}
+
+// ── VIEW SWITCHING ─────────────────────────────────────────────────────────
+function switchView(name, btn) {
+  ['dashboard','saliency','mama','datatable','reports','analysis'].forEach(v => {
+    const el = document.getElementById('view-' + v);
+    if (el) el.style.display = v === name ? '' : 'none';
+  });
+  document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  const T = {
+    dashboard: ['Campaign Analytics — Australia Q1 FY26',    '3 CAMPAIGNS · OCT–DEC 2025 · n=1,300 · AP INSIGHTS & ANALYTICS'],
+    saliency:  ['Brand & Ad Saliency — Q1 FY26',            'COMPETITIVE TRACKING · DEC\'25 PEAK DATA'],
+    mama:      ['MAMA Awards Event Analysis',                 'MNET ASIAN MUSIC AWARDS 2025 · BRAND IMPACT'],
+    datatable: ['Data Table — Q1 FY26 Campaign Diagnostics', 'FILTERABLE BY CAMPAIGN & SEGMENT'],
+    reports:   ['Uploaded Reports',                           'SOURCE DOCUMENTS INDEXED'],
+    analysis:  ['AI Deep Analysis — Q1 FY26',                'POWERED BY CLAUDE · FULL CONTEXT'],
+  };
+  const [title, sub] = T[name] || T.dashboard;
+  document.getElementById('view-title').textContent = title;
+  document.getElementById('view-sub').textContent = sub;
+  if (name === 'datatable') renderTable();
+}
+
+// ── INIT ───────────────────────────────────────────────────────────────────
+window.addEventListener('DOMContentLoaded', () => {
+  renderGrid();
+  renderSegPanel();
+});
+</script>
+</body>
+</html>
